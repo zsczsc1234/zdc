@@ -1,0 +1,8 @@
+project_name = "LAN Chat Modern Core"
+project_purpose = "Preserve the original LAN chat idea while providing a portable runtime, test harness, and migration surface"
+chat_port = 9999
+file_port = 8888
+history_file_name = "history.log"
+transfer_chunk_size = 4096
+report_file_name = "session-report.md"
+default_status = "available"

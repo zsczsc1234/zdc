@@ -1,0 +1,15 @@
+*.suo
+*.user
+*.pdb
+*.exe
+*.pyc
+__pycache__/
+.pytest_cache/
+.runtime/
+reports/
+**/obj/
+**/bin/Interop.*.dll
+**/bin/AxInterop.*.dll
+**/obj/**/*.dll
+history.log
+session-report.md

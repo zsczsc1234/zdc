@@ -1,0 +1,11 @@
+Legacy desktop notes
+
+The original repository included early setup notes for historical desktop dependencies.
+Those notes are preserved here in English because maintained text artifacts now follow an English-only policy.
+
+Important context:
+
+- the legacy desktop projects depend on old Visual Studio and ActiveX components
+- the desktop code now lives under `legacy_chat_desktop/`
+- those projects are kept as product-history snapshots
+- the Python modernization core is the primary path for execution, testing, reporting, and repository checks
